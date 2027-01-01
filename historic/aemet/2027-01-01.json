@@ -1,0 +1,8 @@
+{
+ "font": "AEMET",
+ "descarregat_utc": "2027-01-01T23:26:08Z",
+ "dades": {
+  "descripcion": "Error al obtener los datos",
+  "estado": 404
+ }
+}
